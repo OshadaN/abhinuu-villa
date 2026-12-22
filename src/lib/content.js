@@ -1,7 +1,7 @@
 // All editable copy & media lives here. Swap placeholders for real content when the client sends it.
 import slide1 from '../assets/images/hero/slide-1-pool-sunset.webp'
-import slide2 from '../assets/images/hero/slide-2-bedroom.webp'
-import slide3 from '../assets/images/hero/slide-3-kitchen.webp'
+import slide2 from '../assets/images/hero/slide-2-kitchen.webp'
+import slide3 from '../assets/images/hero/slide-3-bedroom.webp'
 import slide4 from '../assets/images/hero/slide-4-dining.webp'
 import g1 from '../assets/images/gallery/01-master-bedroom.webp'
 import g2 from '../assets/images/gallery/02-outdoor-shower.webp'
