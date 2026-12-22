@@ -96,29 +96,42 @@ export const GALLERY = [
 // ---------- Reviews ----------
 export const REVIEWS = [
   {
-    name: 'Sophie & Daniel M.',
+    name: 'Prajwal Patil',
     stars: 5,
     text:
-      'We chose Abhinuu for our fifth anniversary and it exceeded everything we had imagined. From the moment we arrived, the villa felt calm, private and beautifully cared for. The pool at sunset was the highlight of our trip, with the palms glowing gold and not another soul in sight. The team arranged a candle-lit dinner on the lawn without us having to ask twice, and every small detail, from the flowers to the music, was thoughtful. Breakfast arrived exactly when we wanted it. We slept better than we have in years and left feeling genuinely refreshed. It is rare to find a place that is both elegant and warm. We are already planning to return next year, and we would recommend it to any couple.'
+      'We had an amazing experience staying here! From the moment we arrived, the owner made us feel so comfortable and welcome. The property was absolutely beautiful, with a stunning swimming pool and direct access to a private beach. The pool was spotless and maintained really well. We were their very first guests, which made our stay even more memorable. The hospitality, service, cleanliness, and overall atmosphere were beyond our expectations. Everything was taken care of, and we couldn’t have asked for a better experience. Definitely a hidden gem worth visiting! I would highly recommend this stay to anyone planning a trip to Unawatuna or Mirissa. You won’t be disappointed!'
   },
   {
-    name: 'Nadeesha P.',
+    name: 'Shradss Hiremath',
     stars: 5,
     text:
-      'I organised my sister’s engagement party at Abhinuu and I could not have asked for a better setting. The gardens looked stunning in the afternoon light, and the staff handled the setup, the catering and the little last-minute changes with total calm. Our guests kept asking who had designed the space, because everything felt so considered and so relaxed at the same time. The pool area was perfect for photographs, and the evening breeze made the whole night feel effortless. Communication before the event was quick and clear, which made planning much easier from overseas. Thank you to everyone who looked after us. Our family will remember this celebration for a very long time, and I already know where the next one will be held.'
+      'We had an absolutely wonderful stay! The owner was incredibly welcoming and made sure we had the best experience throughout our visit. The property was beautiful, with a lovely swimming pool and a private beach. The pool was exceptionally clean and very well maintained. We were actually their very first guests, which made the experience even more special! Everything was perfect, from the hospitality to the overall ambience and service. We truly enjoyed every moment of our stay. I would highly recommend this place to anyone visiting Unawatuna or Mirissa. If you’re looking for a beautiful, peaceful stay with excellent hospitality, this is definitely the place to be!'
   },
   {
-    name: 'Rohan K.',
+    name: 'Dhruvanthi D',
     stars: 5,
     text:
-      'Three generations of our family stayed for a long weekend and everyone found something to love. The children spent hours in the pool, my parents enjoyed the shaded seating under the trees, and my wife and I finally had time to simply sit and talk without watching the clock. The villa is spotless, spacious and quietly luxurious, never showy. The hosts were helpful without ever being intrusive, and they remembered our preferences from the first morning. Meals were fresh and generous, and the sea air made every day feel slower in the best way. It felt less like a rental and more like a private home that someone had prepared just for us. We will be back, and we are already telling our friends.'
+      'We had an absolutely wonderful stay at ABHINU! The hotel was beautiful, and the backyard was especially aesthetic and peaceful. The swimming pool was so much fun, and the beach is just a short walk away, making it incredibly accessible. The cleanliness was excellent, with fresh towels provided every single day and great housekeeping services. What made our stay even more special was the hospitality. Anuradha, the owner, was incredibly sweet, caring and welcoming.She made sure we were comfortable throughout our stay and genuinely made us feel at home. The entire experience was warm, pleasant and memorable. Highly recommend ABHINU to anyone looking for a lovely stay near the beach. Would definitely love to visit again!'
   },
   {
-    name: 'Isabelle T.',
+    name: 'Pallavi M Shigli',
     stars: 5,
     text:
-      'We held a small wedding ceremony on the lawn at sunset and it was everything we hoped for. The team listened carefully to what we wanted, offered gentle suggestions, and then quietly made it all happen. On the day, the light over the water was unreal, the setup was elegant without being overdone, and our guests were looked after from start to finish. We never once had to worry about logistics, which meant we could be fully present for each other. The photographs are beautiful, but what stays with us is the feeling of the place: peaceful, romantic and completely ours for the day. Abhinuu is truly special, and we thank everyone who made our wedding so memorable for us all.'
+      'We had such a wonderful stay! The property has a stunning sea view, with the beach just a beautiful sight to wake up to. The rooms were really good, clean, comfortable, and equipped with all the necessary amenities. The service was equally amazing, making our stay even more comfortable. The swimming pool and the lovely swing were definitely added highlights, making the whole experience even more special. And a special mention to the owner, who was honestly the best! So kind, welcoming, and friendly. The way he treated us with so much warmth and care made us feel truly at home. Overall, an amazing place, beautiful views, great hospitality, and memories to cherish. Highly recommended!'
+  },
+  {
+    name: 'Trilok Sachin',
+    stars: 5,
+    text:
+      'Lovely stay! The place is a short walk from the beach and the rooms were spotless, well furnished and had everything we needed. Anu was a warm and thoughtful host and made sure we were comfortable throughout. Would happily stay here again!'
+  },
+  {
+    name: 'Savyasachi B',
+    stars: 5,
+    text:
+      'The place is perfect for access to the beach and has great interiors with all amenities! Anu went the extra mile to make us feel comfortable!'
   }
+
 ]
 
 // ---------- About ----------
