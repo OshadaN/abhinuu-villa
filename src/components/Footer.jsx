@@ -4,6 +4,7 @@ import { SITE } from '../lib/config'
 import { Facebook, Instagram } from './Icons'
 import PoweredBy from './PoweredBy'
 import logo from '../assets/images/logo-full-cream.webp'
+import { Facebook, Instagram, TikTok } from './Icons'
 import './Footer.css'
 
 export default function Footer() {
@@ -25,6 +26,7 @@ export default function Footer() {
         <div className="footer__social">
           <a href={SITE.facebookUrl} target="_blank" rel="noopener noreferrer" aria-label="Abhinuu on Facebook"><Facebook /></a>
           <a href={SITE.instagramUrl} target="_blank" rel="noopener noreferrer" aria-label="Abhinuu on Instagram"><Instagram /></a>
+          <a href={SITE.tiktokUrl} target="_blank" rel="noopener noreferrer" aria-label="Abhinuu on TikTok"><TikTok /></a>
         </div>
       </div>
 

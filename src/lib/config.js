@@ -8,6 +8,7 @@ export const SITE = {
   whatsappNumber: env.VITE_WHATSAPP_NUMBER || '94000000000',
   facebookUrl: env.VITE_FACEBOOK_URL || 'https://www.facebook.com/',
   instagramUrl: env.VITE_INSTAGRAM_URL || 'https://www.instagram.com/',
+    tiktokUrl: env.VITE_TIKTOK_URL || 'https://www.tiktok.com/',
   // Developer credit link (MegaDevelops Facebook page) – replace with the real page
   developerUrl: env.VITE_MEGADEVELOPS_URL || 'https://www.facebook.com/',
   email: env.VITE_CONTACT_EMAIL || 'stay.abhinue@gmail.com',
