@@ -1,7 +1,6 @@
 import { useApp } from '../context/AppContext'
 import { FOOTER_LINKS, pathFor } from '../lib/navigation'
 import { SITE } from '../lib/config'
-import { Facebook, Instagram } from './Icons'
 import PoweredBy from './PoweredBy'
 import logo from '../assets/images/logo-full-cream.webp'
 import { Facebook, Instagram, TikTok } from './Icons'
