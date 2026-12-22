@@ -29,52 +29,63 @@ export const PACKAGES = [
   {
     id: 'silver',
     name: 'Silver',
+    note: 'Perfect for couples seeking a relaxing tropical getaway.',
     summary: 'A relaxed day at the villa',
-    price: 'LKR 00,000',
-    unit: 'per day',
+    price: 'LKR 25,000',
+    unit: 'PER ROOM / PER NIGHT',
     tone: { a: '#e4e6ea', b: '#9ea3ab' },
     description:
-      'Private use of the villa, pool and gardens for the day. A simple, unhurried way to enjoy Abhinuu with the people who matter most.',
+      'A romantic overnight retreat with breakfast and a poolside evening setup, leaving you free to relax and feel looked after.',
     includes: [
-      'Exclusive use of the pool and gardens',
-      'Welcome drinks on arrival',
-      'Poolside lounge seating and towels',
-      'Dedicated host for the day',
-      'Parking for up to 4 vehicles'
+      '⁠1 Double Room (DBL)',
+      'Living room facilities',
+      'Kitchen access',
+      'Parking facilities',
+      '⁠Swimming pool access (shared basis)',
+      'Private beach access',
+      'Complimentary Wi-Fi'
     ]
+
   },
   {
     id: 'gold',
     name: 'Gold',
-    summary: 'An overnight stay for two',
-    price: 'LKR 00,000',
+    note: 'Ideal for families and small groups looking for a comfortable villa experience.',
+    summary: 'An overnight stay for families or small groups',
+    price: 'LKR 55,000',
     unit: 'per night',
     tone: { a: '#f0d9a0', b: '#b88a3a' },
     description:
-      'A romantic overnight retreat with breakfast and an evening set up by the pool, so you can arrive with nothing planned and leave feeling looked after.',
+      'Relax in comfort with spacious rooms and private beach access',
     includes: [
-      'Overnight stay in the villa',
-      'Candle-lit dinner by the pool',
-      'Breakfast served at your table',
-      'Fresh flowers and turn-down service',
-      'Late check-out, subject to availability'
+      '1 Double Room (DBL)',
+      '1 Triple Room (TPL)',
+      '⁠Living room facilities',
+      '⁠Kitchen access',
+      '⁠Parking facilities',
+      'Swimming pool access (shared basis)',
+      'Private beach access',
+      'Complimentary Wi-Fi'
     ]
   },
   {
     id: 'platinum',
     name: 'Platinum',
+    note: 'Enjoy the ultimate luxury, privacy and exclusivity with your family and friends.',
     summary: 'The full celebration',
-    price: 'LKR 00,000',
-    unit: 'per event',
+    price: 'LKR 80,000',
+    unit: 'per night',
     tone: { a: '#e3dfec', b: '#7f7894' },
     description:
-      'For weddings, anniversaries and milestone parties. We plan the setting, the menu and the evening with you, and look after every detail on the day.',
+      'Celebrate in complete privacy with exclusive villa access, a private pool, and beachfront luxury for unforgettable gatherings.',
     includes: [
-      'Full-villa exclusive use for your event',
-      'Styling and decor design consultation',
-      'Chef-prepared multi-course menu',
-      'On-site event coordinator',
-      'Sunset ceremony setup on the lawn'
+      'Exclusive access to the entire villa',
+      'Living room facilities',
+      'Kitchen access',
+      'Parking facilities',
+      'Exclusive swimming pool access',
+      'Private beach access',
+      'Complimentary Wi-Fi'
     ]
   }
 ]

@@ -44,7 +44,7 @@ export default function PackageModal({ pkg, onClose }) {
               <div>
                 <button className="btn btn--solid" data-autofocus onClick={() => setStep('form')}>Get Package</button>
               </div>
-              <p className="pm__note">Next, tell us who you are and when you’d like to visit. We’ll continue on WhatsApp.</p>
+              <p className="pm__note">{pkg.note}</p>
             </>
           ) : (
             <>
