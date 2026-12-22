@@ -1,0 +1,27 @@
+.ef { --ef-ink: var(--ink); --ef-line: rgba(29, 17, 12, 0.28); --ef-accent: var(--primary); --ef-mute: rgba(29, 17, 12, 0.6); display: grid; gap: 1.5rem; }
+.ef--dark { --ef-ink: var(--cream); --ef-line: rgba(245, 235, 224, 0.4); --ef-accent: var(--gold); --ef-mute: rgba(245, 235, 224, 0.7); }
+.ef__row { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+@media (max-width: 560px) { .ef__row { grid-template-columns: 1fr; } }
+.ef__field { position: relative; padding-top: 1.1rem; min-width: 0; }
+.ef__field input, .ef__field textarea { width: 100%; padding: 0.55rem 0; font: inherit; font-size: 1.05rem; color: var(--ef-ink); background: transparent; border: 0; border-bottom: 1px solid var(--ef-line); border-radius: 0; outline: none; resize: vertical; min-width: 0; color-scheme: light; }
+.ef--dark .ef__field input, .ef--dark .ef__field textarea { color-scheme: dark; }
+.ef__field label { position: absolute; left: 0; top: 1.65rem; color: var(--ef-mute); pointer-events: none; transform-origin: left; transition: transform 0.4s var(--ease), color 0.3s; }
+.ef__field input:focus + label, .ef__field input:not(:placeholder-shown) + label, .ef__field textarea:focus + label, .ef__field textarea:not(:placeholder-shown) + label, .ef__field input[type='date'] + label, .ef__field input[type='time'] + label { transform: translateY(-1.45rem) scale(0.78); color: var(--ef-accent); }
+.ef__bar { position: absolute; left: 0; right: 0; bottom: 0; height: 2px; background: var(--ef-accent); transform: scaleX(0); transform-origin: left; transition: transform 0.5s var(--ease); }
+.ef__field:focus-within .ef__bar { transform: scaleX(1); }
+.ef__field.has-error .ef__bar { transform: scaleX(1); background: #d4452c; }
+.ef__field small { display: block; margin-top: 0.3rem; font-size: 0.82rem; color: #d4452c; }
+.ef--dark .ef__field small { color: #ffb4a3; }
+.ef__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; margin-top: 0.4rem; }
+.ef__back { color: var(--ef-mute); text-decoration: underline; text-underline-offset: 4px; }
+.ef__back:hover { color: var(--ef-ink); }
+.ef__submit { font-size: 1rem; min-height: 54px; padding: 0 2rem; }
+.ef--dark .btn--solid { background: var(--cream); color: var(--primary); }
+.ef--dark .btn--solid:hover { background: #fff; }
+.ef__done { justify-items: start; align-content: center; min-height: 260px; }
+.ef__done h3 { font-size: 1.8rem; color: var(--ef-ink); }
+.ef__done p { margin: 0; color: var(--ef-mute); max-width: 32ch; }
+.ef--dark.ef__done .btn--outline { border-color: var(--cream); color: var(--cream); }
+.ef__tick { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 50%; background: var(--ef-accent); color: var(--cream); font-size: 1.5rem; animation: efPop 0.7s cubic-bezier(0.34, 1.56, 0.64, 1); }
+.ef--dark .ef__tick { color: var(--primary); }
+@keyframes efPop { from { transform: scale(0); } }

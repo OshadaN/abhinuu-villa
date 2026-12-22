@@ -1,0 +1,14 @@
+@property --pb-angle { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+.pb { position: relative; display: inline-flex; isolation: isolate; border-radius: 999px; padding: 2px; cursor: none; }
+@media (hover: none), (pointer: coarse) { .pb { cursor: pointer; } }
+.pb__ring, .pb__glow { position: absolute; inset: 0; border-radius: inherit; z-index: -1; opacity: 0; transition: opacity 0.7s ease; background: conic-gradient(from var(--pb-angle), #ff6fae, #ff9f55, #ffd95a, #66f0b2, #55c8ff, #7d72ff, #cc70ff, #ff6fae); animation: pbSpin 5s linear infinite; }
+.pb__glow { inset: -6px; filter: blur(18px); }
+.pb:hover .pb__ring, .pb:focus-visible .pb__ring { opacity: 0.6; }
+.pb:hover .pb__glow, .pb:focus-visible .pb__glow { opacity: 0.38; }
+@keyframes pbSpin { to { --pb-angle: 360deg; } }
+.pb__inner { position: relative; display: inline-flex; gap: 0.35em; align-items: baseline; padding: 0.55rem 1.15rem; border-radius: 999px; background: var(--footer-bg); font-size: 0.85rem; color: rgba(245, 235, 224, 0.7); border: 1px solid rgba(245, 235, 224, 0.14); transition: border-color 0.5s; }
+.pb:hover .pb__inner { border-color: transparent; }
+.pb__inner strong { font-weight: 600; color: var(--cream); letter-spacing: 0.02em; background: linear-gradient(90deg, #ffd7b0, #f5ebe0 40%, #d9c8ff); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+.pb__cursor { position: fixed; left: 0; top: 0; z-index: 900; margin: -17px 0 0 -38px; padding: 0.55rem 1.05rem; border-radius: 999px; pointer-events: none; font-size: 0.78rem; font-weight: 500; letter-spacing: 0.08em; white-space: nowrap; color: #fff; background: rgba(28, 12, 8, 0.82); backdrop-filter: blur(6px); box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.25), 0 8px 30px -8px rgba(125, 114, 255, 0.55); opacity: 0; visibility: hidden; }
+@media (hover: none), (pointer: coarse) { .pb__cursor { display: none; } }
+@media (prefers-reduced-motion: reduce) { .pb__ring, .pb__glow { animation: none; } }

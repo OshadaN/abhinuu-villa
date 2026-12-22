@@ -1,0 +1,24 @@
+.rv { background: var(--paper); padding-inline: 0; }
+.rv__glow { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(40% 45% at 12% 20%, rgba(217, 166, 111, 0.28), transparent 70%), radial-gradient(38% 45% at 55% 0%, rgba(107, 34, 17, 0.1), transparent 70%), radial-gradient(35% 45% at 90% 85%, rgba(230, 211, 189, 0.9), transparent 70%); }
+.rv__layout { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(280px, 30%) minmax(0, 1fr); align-items: center; gap: clamp(1.5rem, 4vw, 4rem); }
+.rv__intro { padding-left: var(--gutter); }
+.rv__intro .section__title { font-size: clamp(2rem, 4vw, 3.3rem); }
+.rv__viewport { overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 14%, #000 86%, transparent 100%); mask-image: linear-gradient(90deg, transparent 0, #000 14%, #000 86%, transparent 100%); padding: 1.5rem 0; }
+.rv__track { display: flex; width: max-content; animation: rvScroll 80s linear infinite; will-change: transform; }
+.rv__track.is-paused { animation-play-state: paused; }
+.rv__set { display: flex; gap: clamp(1rem, 2vw, 1.6rem); padding-right: clamp(1rem, 2vw, 1.6rem); }
+@keyframes rvScroll { to { transform: translateX(-50%); } }
+.rv__card { flex: none; width: clamp(290px, 30vw, 420px); padding: clamp(1.4rem, 2.4vw, 2rem); background: #fff; border-radius: 22px; box-shadow: 0 1px 0 rgba(107, 34, 17, 0.08), 0 24px 44px -30px rgba(107, 34, 17, 0.45); transition: transform 0.6s var(--ease), box-shadow 0.6s; }
+.rv__card:hover, .rv__card:focus-visible { transform: translateY(-6px); box-shadow: 0 1px 0 rgba(107, 34, 17, 0.1), 0 34px 54px -30px rgba(107, 34, 17, 0.55); }
+.rv__card header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem 1rem; margin-bottom: 1rem; padding-bottom: 1rem; border-bottom: 1px solid rgba(107, 34, 17, 0.12); }
+.rv__card h3 { font-size: 1.35rem; color: var(--primary); }
+.rv__stars { display: flex; gap: 2px; font-size: 1.05rem; color: rgba(107, 34, 17, 0.2); }
+.rv__stars .on { color: #d9a03f; }
+.rv__card p { margin: 0; font-size: 0.98rem; line-height: 1.7; color: rgba(29, 17, 12, 0.8); }
+
+@media (max-width: 900px) {
+  .rv__layout { grid-template-columns: 1fr; }
+  .rv__intro { padding-right: var(--gutter); }
+  .rv__card { width: min(84vw, 400px); }
+}
+@media (prefers-reduced-motion: reduce) { .rv__track { animation: none; } .rv__viewport { overflow-x: auto; } }

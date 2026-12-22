@@ -1,0 +1,18 @@
+.footer { background: var(--footer-bg); color: var(--cream); padding: clamp(3rem, 7vw, 5.5rem) var(--gutter) 1.6rem; }
+.footer__top { max-width: var(--max); margin: 0 auto; display: grid; grid-template-columns: 1.2fr 1fr auto; gap: clamp(2rem, 5vw, 4rem); align-items: center; padding-bottom: clamp(2rem, 4vw, 3rem); border-bottom: 1px solid rgba(245, 235, 224, 0.16); }
+.footer__brand img { width: clamp(150px, 18vw, 210px); height: auto; }
+.footer__brand p { margin: 0.8rem 0 0; font-family: var(--font-display); letter-spacing: 0.12em; font-size: 0.85rem; color: rgba(245, 235, 224, 0.65); }
+.footer__nav { display: flex; flex-wrap: wrap; gap: 0.6rem 1.8rem; }
+.footer__nav a { position: relative; padding: 0.2rem 0; color: rgba(245, 235, 224, 0.85); transition: color 0.3s; }
+.footer__nav a::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: var(--cream); transform: scaleX(0); transform-origin: right; transition: transform 0.45s var(--ease); }
+.footer__nav a:hover, .footer__nav a:focus-visible { color: #fff; }
+.footer__nav a:hover::after, .footer__nav a:focus-visible::after { transform: scaleX(1); transform-origin: left; }
+.footer__social { display: flex; gap: 0.8rem; }
+.footer__social a { display: grid; place-items: center; width: 46px; height: 46px; border-radius: 50%; border: 1px solid rgba(245, 235, 224, 0.3); font-size: 1.25rem; transition: background 0.4s, color 0.4s, transform 0.4s var(--ease); }
+.footer__social a:hover, .footer__social a:focus-visible { background: var(--cream); color: var(--primary); transform: translateY(-3px); }
+.footer__bottom { max-width: var(--max); margin: 0 auto; padding-top: 1.5rem; display: flex; flex-wrap: wrap; gap: 1rem 2rem; align-items: center; justify-content: space-between; }
+.footer__bottom p { margin: 0; font-size: 0.85rem; color: rgba(245, 235, 224, 0.6); }
+@media (max-width: 820px) {
+  .footer__top { grid-template-columns: 1fr; justify-items: start; }
+  .footer__bottom { flex-direction: column; align-items: flex-start; }
+}

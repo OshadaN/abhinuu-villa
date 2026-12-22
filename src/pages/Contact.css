@@ -1,0 +1,13 @@
+.contact { background: var(--cream); }
+.contact::before { content: ''; position: absolute; inset: 0; background: radial-gradient(45% 50% at 100% 0%, rgba(217, 166, 111, 0.35), transparent 70%), radial-gradient(40% 50% at 0% 100%, rgba(107, 34, 17, 0.1), transparent 70%); pointer-events: none; }
+.contact__layout { display: grid; grid-template-columns: 1fr 1.1fr; gap: clamp(2rem, 6vw, 6rem); align-items: center; }
+.contact__list { list-style: none; margin: clamp(1.6rem, 4vw, 2.6rem) 0 0; padding: 0; display: grid; gap: 1.4rem; }
+.contact__list li { display: flex; gap: 1rem; align-items: flex-start; }
+.contact__list > li > svg { flex: none; width: 46px; height: 46px; padding: 12px; border-radius: 50%; border: 1px solid rgba(107, 34, 17, 0.3); color: var(--primary); }
+.contact__list span { display: block; font-size: 0.85rem; color: rgba(29, 17, 12, 0.6); }
+.contact__list a, .contact__list p { margin: 0; font-size: 1.1rem; color: var(--ink); overflow-wrap: anywhere; }
+.contact__list a { background: linear-gradient(currentColor, currentColor) 0 100% / 0 1.5px no-repeat; transition: background-size 0.5s var(--ease), color 0.3s; padding-bottom: 2px; }
+.contact__list a:hover, .contact__list a:focus-visible { color: var(--primary); background-size: 100% 1.5px; }
+.contact__card { padding: clamp(1.6rem, 4vw, 3rem); border-radius: 36px 36px 14px 14px; background: var(--paper); box-shadow: 0 1px 0 rgba(107, 34, 17, 0.08), 0 40px 70px -44px rgba(107, 34, 17, 0.55); display: grid; gap: 1.2rem; }
+.contact__card h3 { font-size: clamp(1.5rem, 2.6vw, 2rem); color: var(--primary); }
+@media (max-width: 900px) { .contact__layout { grid-template-columns: 1fr; } }
