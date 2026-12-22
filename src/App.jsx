@@ -9,6 +9,7 @@ import Gallery from './pages/Gallery'
 import Reviews from './pages/Reviews'
 import About from './pages/About'
 import Contact from './pages/Contact'
+import Excursions from './pages/Excursions'
 
 export default function App() {
   return (
@@ -22,6 +23,7 @@ export default function App() {
         <Home />
         <Packages />
         <Gallery />
+        <Excursions />
         <Reviews />
         <About />
         <Contact />

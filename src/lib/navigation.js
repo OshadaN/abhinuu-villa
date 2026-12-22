@@ -3,9 +3,11 @@ export const SECTIONS = [
   { id: 'home', label: 'Home' },
   { id: 'packages', label: 'Packages' },
   { id: 'gallery', label: 'Gallery' },
+  { id: 'excursions', label: 'Excursions' },
   { id: 'reviews', label: 'Reviews' },
   { id: 'about-us', label: 'About Us' },
-  { id: 'contact-us', label: 'Contact Us' }
+  { id: 'contact-us', label: 'Contact Us' },
+  
 ]
 
 export const FOOTER_LINKS = SECTIONS.filter((s) => s.id !== 'reviews')
