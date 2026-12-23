@@ -20,7 +20,7 @@ export default function ExcursionModal({ data, onClose }) {
     const ctx = gsap.context(() => {
       // the pop-up opens as a circle that grows out of the box you clicked
       gsap.fromTo(backdrop.current, { clipPath: `circle(0px at ${x}px ${y}px)` }, { clipPath: `circle(${reach}px at ${x}px ${y}px)`, duration: 0.95, ease: 'power3.inOut', clearProps: 'clipPath' })
-      gsap.fromTo(panel.current, { autoAlpha: 0, y: 40, scale: 0.96 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.8, delay: 0.3, ease: 'expo.out' })
+      gsap.fromTo(panel.current, { autoAlpha: 0, y: 40, scale: 0.96 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.8, delay: 0.3, ease: 'expo.out', clearProps: 'transform' })
       gsap.from('.xm__in', { y: 22, autoAlpha: 0, duration: 0.7, stagger: 0.09, delay: 0.5, ease: 'power3.out' })
     })
     return () => ctx.revert()

@@ -11,34 +11,34 @@ export const EXCURSIONS = [
     tone: { a: '#2f7c86', b: '#12404a' }, // placeholder colours only
     items: [
       {
-        id: 'secluded-cove',
-        title: 'Secluded Cove',
+        id: 'Thalpe Rock Pool',
+        title: 'Thalpe Nature Rock Pool',
         image: null,
         pos: '50% 50%',
         alt: 'A quiet cove with golden sand and palm trees',
         description:
-          'A quiet curve of golden sand sheltered by swaying palms, where the water stays calm and clear. It is a lovely spot for an early swim, a slow walk at sunrise or a picnic away from the crowds. Bring a towel, some sunscreen and a sense of unhurried time, and let the gentle waves take care of the rest.',
+          'Discover the breathtaking beauty of Thalpe Nature Rock Pools, a unique coastal attraction in southern Sri Lanka. Surrounded by stunning rock formations and crystal-clear ocean waters, these natural pools offer a peaceful tropical escape. Enjoy spectacular seaside views, capture unforgettable photographs, and experience the charm of Sri Lanka’s beautiful southern coastline.',
+        travel: 'Approx. 05 minutes from the villa'
+      },
+      {
+        id: 'Wijaya Beach',
+        title: 'Wijaya Beach',
+        image: null,
+        pos: '50% 50%',
+        alt: 'A beautiful beach with clear water and golden sand',
+        description:
+          'Discover Wijaya Beach, a beautiful coastal escape near Galle, Sri Lanka. Enjoy golden sands, turquoise waters, swaying palm trees, and a relaxing tropical atmosphere. Perfect for swimming, sunbathing, and stunning ocean views, with occasional sea turtle sightings. Visit Wijaya Beach and experience unforgettable moments along Sri Lanka’s southern coast.',
         travel: 'Approx. 10 minutes from the villa'
       },
       {
-        id: 'sunset-boat-ride',
-        title: 'Sunset Boat Ride',
+        id: 'Jungle Beach',
+        title: 'Jungle Beach',
         image: null,
         pos: '50% 50%',
-        alt: 'A small boat on the sea at sunset',
+        alt: 'A beautiful beach with clear water and golden sand',
         description:
-          'Glide across open water as the sky turns from gold to rose, with a gentle sea breeze and the shoreline fading behind you. Local boatmen know the best vantage points for the evening light, and many trips include a chance to spot dolphins. It is a peaceful, romantic way to end a day and a favourite with couples.',
+          'Discover Jungle Beach in Unawatuna, a hidden tropical paradise surrounded by lush greenery and crystal-clear waters. Enjoy peaceful surroundings, golden sands, snorkelling, and breathtaking coastal views. Perfect for relaxation and adventure, this beautiful beach offers an unforgettable escape into Sri Lanka’s natural beauty.',
         travel: 'Approx. 20 minutes from the villa'
-      },
-      {
-        id: 'reef-snorkelling',
-        title: 'Coral Reef Snorkelling',
-        image: null,
-        pos: '50% 50%',
-        alt: 'Colourful fish above a coral reef',
-        description:
-          'Slip into warm, shallow water and drift above colourful coral gardens busy with tropical fish. Guides provide masks and fins, share tips for beginners and keep a careful eye on conditions, so even first-timers feel at ease. Early mornings usually offer the clearest water, and the reef is close enough to enjoy in a relaxed half day.',
-        travel: 'Approx. 25 minutes from the villa'
       }
     ]
   },
@@ -49,34 +49,34 @@ export const EXCURSIONS = [
     tone: { a: '#4d7a45', b: '#1d3a21' },
     items: [
       {
-        id: 'rainforest-walk',
-        title: 'Rainforest Walk',
+        id: 'Koggala Lake Boat Safari',
+        title: 'Koggala Lake Boat Safari',
         image: null,
         pos: '50% 50%',
-        alt: 'A shaded forest trail with tall trees',
+        alt: 'A serene lake surrounded by lush vegetation',
         description:
-          'Follow a shaded trail beneath towering trees, past streams, ferns and the calls of unseen birds. A local guide points out medicinal plants, butterflies and the occasional monkey along the way. The path is gentle enough for most visitors, and the cool, green air is a refreshing change from the sunny coast. Wear sturdy shoes and bring water.',
-        travel: 'Approx. 45 minutes from the villa'
+          'Experience the beauty of Koggala Lake with an unforgettable boat safari. Explore lush mangrove forests, charming islands, and diverse wildlife while enjoying peaceful waters and stunning natural scenery. Discover Sri Lanka’s rich biodiversity and local culture. Book your boat safari and create lasting memories in nature.',
+        travel: 'Approx. 10 minutes from the villa'
       },
       {
-        id: 'river-safari',
-        title: 'River Safari',
+        id: 'Sea Turtle Conservation Centre',
+        title: 'Sea Turtle Conservation Centre',
         image: null,
         pos: '50% 50%',
-        alt: 'A boat drifting along a river lined with mangroves',
+        alt: 'A conservation center dedicated to protecting sea turtles',
         description:
-          'Drift quietly along a winding river lined with mangroves, where kingfishers, herons and monitor lizards are regular sights. The boat moves slowly so you can watch and photograph without disturbing the wildlife. Morning and late afternoon departures are the most rewarding, and the calm, glassy water makes the whole journey feel wonderfully slow and restful.',
-        travel: 'Approx. 30 minutes from the villa'
+          'Visit the Sea Turtle Conservation Centre in Habaraduwa and discover the importance of protecting marine life. Learn about sea turtle conservation, rehabilitation, and the challenges these beautiful creatures face. Enjoy an educational experience while supporting awareness and protection of Sri Lanka’s precious marine wildlife.',
+        travel: 'Approx. 10 minutes from the villa'
       },
       {
-        id: 'wetland-birdwatching',
-        title: 'Wetland Birdwatching',
+        id: 'Traditional Stilt Fishing',
+        title: 'Traditional Stilt Fishing',
         image: null,
         pos: '50% 50%',
-        alt: 'Birds standing in a calm wetland at dawn',
+        alt: 'A local fisher standing on stilts in a calm lagoon',
         description:
-          'A tranquil network of lagoons and marshes that attracts both resident and migratory birds. Bring binoculars and a camera, and let a local guide help you spot herons, egrets, pelicans and other colourful visitors. It is best enjoyed at dawn, when the light is soft and the air is still, with a flask of tea close at hand.',
-        travel: 'Approx. 35 minutes from the villa'
+          'Experience traditional stilt fishing (Ritipanna), a unique fishing practice along Sri Lanka’s southern coast. Watch local fishermen balance on wooden poles above the ocean, showcasing a fascinating cultural tradition. Visit and capture this iconic glimpse of Sri Lankan heritage and coastal life.',
+        travel: 'Approx. 10 minutes from the villa'
       }
     ]
   },
