@@ -115,7 +115,45 @@ export const EXCURSIONS = [
         description:
           'A lively morning market full of fresh fruit, spices, fish and handmade crafts. Wander the stalls with a local host, taste seasonal produce and pick up small souvenirs directly from the makers. It is a colourful glimpse of everyday life nearby, and a good place to gather ingredients if you plan to cook a special meal at the villa.',
         travel: 'Approx. 15 minutes from the villa'
+      },
+      {
+    id: 'adventure',
+    title: 'Adventure & Activities',
+    blurb: 'Active days for thrill-seekers and families.',
+    tone: { a: '#c0623f', b: '#53200f' },
+    items: [
+      {
+        id: 'surf-lessons',
+        title: 'Surf Lessons',
+        image: null,
+        pos: '50% 50%',
+        alt: 'A surfer riding a gentle wave',
+        description:
+          'Learn to stand up on a board in gentle, beginner-friendly waves with patient local instructors. Lessons cover safety, paddling and balance, and boards and rash vests are provided. Most people are riding their first waves within an hour, and experienced surfers can book a guided session at the better breaks. Mornings usually offer the cleanest conditions.',
+        travel: 'Approx. 15 minutes from the villa'
+      },
+      {
+        id: 'quad-bike-trail',
+        title: 'Quad Bike Trail',
+        image: null,
+        pos: '50% 50%',
+        alt: 'Quad bikes on a trail through coconut groves',
+        description:
+          'Ride a guided trail through coconut groves, village paths and open fields on a comfortable quad bike. Helmets and a short briefing are included, and guides set a pace to suit the group, so beginners are welcome. The route stops at a quiet viewpoint for photographs and a cold drink, making it a fun, dusty half-day adventure.',
+        travel: 'Approx. 30 minutes from the villa'
+      },
+      {
+        id: 'waterfall-trek',
+        title: 'Waterfall Trek',
+        image: null,
+        pos: '50% 50%',
+        alt: 'A waterfall pouring into a natural pool in the forest',
+        description:
+          'Hike through lush forest to a hidden waterfall and cool off in the natural pool at its base. The walk is moderate, with some uneven steps, so wear sturdy shoes and bring a swimsuit and a towel. A local guide leads the way and shares stories of the area. Go in the morning, when the paths are shaded and quiet.',
+        travel: 'Approx. 50 minutes from the villa'
       }
+    ]
+  }
     ]
   }
 ]
