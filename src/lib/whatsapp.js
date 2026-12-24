@@ -98,5 +98,19 @@ export const gmailComposeUrl = (
 ) =>
   `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(SITE.email)}&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`
 
-export const mapsDirectionsUrl = () =>
-  `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(SITE.mapsDestination)}&travelmode=driving`
+const GOOGLE_MAPS_LINK = /^https:\/\/((www\.|maps\.)?google\.[a-z.]+\/maps|maps\.app\.goo\.gl|goo\.gl\/maps)/i
+
+export const mapsDirectionsUrl = () => {
+  const { mapsPlaceId, mapsPlaceName, mapsLink, mapsDestination } = SITE
+  if (mapsPlaceId) {
+    const q = new URLSearchParams({
+      api: '1',
+      destination: mapsPlaceName || mapsDestination,
+      destination_place_id: mapsPlaceId,
+      travelmode: 'driving'
+    })
+    return `https://www.google.com/maps/dir/?${q.toString()}`
+  }
+  if (mapsLink && GOOGLE_MAPS_LINK.test(mapsLink)) return mapsLink
+  return `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(mapsDestination)}&travelmode=driving`
+}
