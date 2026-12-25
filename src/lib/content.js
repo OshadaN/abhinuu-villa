@@ -3,15 +3,16 @@ import slide1 from '../assets/images/hero/01.PNG'
 import slide2 from '../assets/images/hero/02.webp'
 import slide3 from '../assets/images/hero/03.webp'
 import slide4 from '../assets/images/hero/04.webp'
-import g1 from '../assets/images/gallery/01-master-bedroom.webp'
-import g2 from '../assets/images/gallery/02-outdoor-shower.webp'
-import g3 from '../assets/images/gallery/03-bedroom-curtains.webp'
-import g4 from '../assets/images/gallery/04-dining-area.webp'
-import g5 from '../assets/images/gallery/05-twin-bedroom.webp'
-import g6 from '../assets/images/gallery/06-pool-loungers.webp'
-import g7 from '../assets/images/gallery/07-dining-artwork.webp'
-import g8 from '../assets/images/gallery/08-twin-bedroom-wide.webp'
-import g9 from '../assets/images/gallery/09-bedroom-corner.webp'
+
+import g1 from '../assets/images/gallery/01.JPG'
+import g2 from '../assets/images/gallery/02.JPG'
+import g3 from '../assets/images/gallery/03.JPG'
+import g4 from '../assets/images/gallery/04.JPG'
+import g5 from '../assets/images/gallery/05.JPG'
+import g6 from '../assets/images/gallery/06.JPG'
+import g7 from '../assets/images/gallery/07.PNG'
+import g8 from '../assets/images/gallery/08.PNG'
+import g9 from '../assets/images/gallery/09.PNG'
 
 // ---------- Home slider (4 slides) ----------
 // All four use the single sample photo for now. Replace each `src` with a real image import, e.g.
@@ -141,6 +142,18 @@ export const REVIEWS = [
     stars: 5,
     text:
       'The place is perfect for access to the beach and has great interiors with all amenities! Anu went the extra mile to make us feel comfortable!'
+  },
+  {
+    name: 'Ishani Jamwal',
+    stars: 5,
+    text:
+      'The place is beautiful and quaint! Just next to the beach, a perfect getaway location. The host is quite hospitable and catered to all our requests. Highly recommend.'
+  },
+  {
+    name: 'Ishani Jamwal',
+    stars: 5,
+    text:
+      'The place is beautiful and quaint! Just next to the beach, a perfect getaway location. The host is quite hospitable and catered to all our requests. Highly recommend.'
   }
 
 ]
