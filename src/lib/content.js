@@ -15,9 +15,6 @@ import g8 from '../assets/images/gallery/08.PNG'
 import g9 from '../assets/images/gallery/09.PNG'
 
 // ---------- Home slider (4 slides) ----------
-// All four use the single sample photo for now. Replace each `src` with a real image import, e.g.
-//   import pool from '../assets/images/pool.jpg'   →   { src: pool, ... }
-// `from`/`to` only change the slow pan used by each slide so the sample photo doesn't look repeated.
 export const SLIDES = [
   { src: slide1, alt: 'Abhinuu pool and gardens at sunset', pos: '50% 60%', from: { scale: 1.16, xPercent: -2 }, to: { scale: 1.04, xPercent: 2 }, origin: '50% 60%' },
   { src: slide2, alt: 'Twin bedroom with towel heart arrangement', pos: '50% 75%', from: { scale: 1.3, xPercent: 4 }, to: { scale: 1.12, xPercent: -1 }, origin: '50% 70%' },
