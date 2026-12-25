@@ -1,8 +1,8 @@
 // All editable copy & media lives here. Swap placeholders for real content when the client sends it.
-import slide1 from '../assets/images/hero/01.PNG'
-import slide2 from '../assets/images/hero/02.webp'
+import slide1 from '../assets/images/hero/01.webp'
+import slide2 from '../assets/images/hero/02.PNG'
 import slide3 from '../assets/images/hero/03.webp'
-import slide4 from '../assets/images/hero/04.webp'
+import slide4 from '../assets/images/hero/04.JPG'
 
 import g1 from '../assets/images/gallery/01.JPG'
 import g2 from '../assets/images/gallery/02.JPG'
