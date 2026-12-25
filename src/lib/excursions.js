@@ -1,3 +1,16 @@
+import thalpeImg from '../assets/images/excursions/img 0.webp'
+import wijayaImg from '../assets/images/excursions/img 13.webp'
+import jungleImg from '../assets/images/excursions/img 14.webp'
+import koggalaImg from '../assets/images/excursions/img 2.webp'
+import turleImg from '../assets/images/excursions/img 4.webp'
+import stiltImg from '../assets/images/excursions/img 5.webp'
+import fortImg from '../assets/images/excursions/img 6.webp'
+import martinImg from '../assets/images/excursions/img 7.webp'
+import teaImg from '../assets/images/excursions/img 8.webp'
+import ropeImg from '../assets/images/excursions/img 12.webp'
+import surfImg from '../assets/images/excursions/img 10.webp'
+import whaleImg from '../assets/images/excursions/img 11.webp'
+
 export const EXCURSIONS_INTRO = {
   title: 'Excursions Around Villa Abhinuu',
   text: 'From quiet coves to ancient temples, the best of the coast and countryside is within easy reach. Select any experience to learn more.'
@@ -13,7 +26,7 @@ export const EXCURSIONS = [
       {
         id: 'Thalpe Rock Pool',
         title: 'Thalpe Nature Rock Pool',
-        image: null,
+        image: thalpeImg,
         pos: '50% 50%',
         alt: 'A quiet cove with golden sand and palm trees',
         description:
@@ -23,7 +36,7 @@ export const EXCURSIONS = [
       {
         id: 'Wijaya Beach',
         title: 'Wijaya Beach',
-        image: null,
+        image: wijayaImg,
         pos: '50% 50%',
         alt: 'A beautiful beach with clear water and golden sand',
         description:
@@ -33,7 +46,7 @@ export const EXCURSIONS = [
       {
         id: 'Jungle Beach',
         title: 'Jungle Beach',
-        image: null,
+        image: jungleImg,
         pos: '50% 50%',
         alt: 'A beautiful beach with clear water and golden sand',
         description:
@@ -51,7 +64,7 @@ export const EXCURSIONS = [
       {
         id: 'Koggala Lake Boat Safari',
         title: 'Koggala Lake Boat Safari',
-        image: null,
+        image: koggalaImg,
         pos: '50% 50%',
         alt: 'A serene lake surrounded by lush vegetation',
         description:
@@ -61,7 +74,7 @@ export const EXCURSIONS = [
       {
         id: 'Sea Turtle Conservation Centre',
         title: 'Sea Turtle Conservation Centre',
-        image: null,
+        image: turleImg,
         pos: '50% 50%',
         alt: 'A conservation center dedicated to protecting sea turtles',
         description:
@@ -71,7 +84,7 @@ export const EXCURSIONS = [
       {
         id: 'Traditional Stilt Fishing',
         title: 'Traditional Stilt Fishing',
-        image: null,
+        image: stiltImg,
         pos: '50% 50%',
         alt: 'A local fisher standing on stilts in a calm lagoon',
         description:
@@ -87,34 +100,34 @@ export const EXCURSIONS = [
     tone: { a: '#a8743a', b: '#4a2c12' },
     items: [
       {
-        id: 'ancient-temple',
-        title: 'Ancient Temple Visit',
-        image: null,
+        id: 'Galle Dutch Fort',
+        title: 'Galle Dutch Fort',
+        image: fortImg,
         pos: '50% 50%',
-        alt: 'A historic temple courtyard shaded by old trees',
+        alt: 'A historic fort with Dutch architecture',
         description:
-          'A serene temple with centuries of history, painted murals and a peaceful courtyard shaded by old trees. Visitors can watch daily rituals, light a lamp and learn about the stories behind the carvings from a friendly local guide. Please dress modestly with shoulders and knees covered, and remove your shoes before entering the inner shrine.',
-        travel: 'Approx. 20 minutes from the villa'
+          'Explore Galle Dutch Fort, a UNESCO World Heritage Site filled with cobblestone streets, colonial architecture, and ocean views. Walk along its historic ramparts, browse charming cafés and shops, and watch the sunset over the Indian Ocean. Visit Galle Fort and step into Sri Lanka’s rich coastal history.',
+        travel: 'Approx. 30 minutes from the villa'
       },
       {
-        id: 'heritage-fort',
-        title: 'Heritage Fort',
-        image: null,
+        id: 'Martin Wickramasinghe Folk Museum',
+        title: 'Martin Wickramasinghe Folk Museum',
+        image: martinImg,
         pos: '50% 50%',
-        alt: 'Old fort walls overlooking the sea',
+        alt: 'A traditional folk museum with cultural artifacts',
         description:
-          'Walk the weathered ramparts of a historic fort overlooking the sea, and step back into centuries of trade, conquest and coastal life. Cobbled lanes inside the walls lead to small museums, galleries and cafés worth lingering in. Late afternoon is ideal, when the stone glows in warm light and the sea wind makes the walk comfortable.',
-        travel: 'Approx. 40 minutes from the villa'
+          'Discover Sri Lanka’s rural heritage at the Martin Wickramasinghe Folk Museum. Explore traditional tools, household objects, and crafts that offer a glimpse into everyday life in the past. Visit the museum in Koggala and step into the cultural world that inspired one of Sri Lanka’s most celebrated writers.',
+        travel: 'Approx. 10 minutes from the villa'
       },
       {
-        id: 'village-market',
-        title: 'Village Market',
-        image: null,
+        id: 'Handunugoda Tea Estate',
+        title: 'Handunugoda Tea Estate',
+        image: teaImg,
         pos: '50% 50%',
-        alt: 'A colourful local market with fruit and spices',
+        alt: 'A scenic tea estate with rolling hills and traditional buildings',
         description:
-          'A lively morning market full of fresh fruit, spices, fish and handmade crafts. Wander the stalls with a local host, taste seasonal produce and pick up small souvenirs directly from the makers. It is a colourful glimpse of everyday life nearby, and a good place to gather ingredients if you plan to cook a special meal at the villa.',
-        travel: 'Approx. 15 minutes from the villa'
+          'Visit Handunugoda Tea Estate near Galle and explore lush tea gardens, scenic countryside, and traditional tea production. Discover the estate’s famous white tea and enjoy a tasting experience. A perfect stop for tea lovers and nature enthusiasts, this estate offers a refreshing glimpse into Sri Lanka’s celebrated tea heritage.',
+        travel: 'Approx. 25 minutes from the villa'
       }
     ]
   },
@@ -125,34 +138,34 @@ export const EXCURSIONS = [
     tone: { a: '#c0623f', b: '#53200f' },
     items: [
       {
-        id: 'surf-lessons',
-        title: 'Surf Lessons',
-        image: null,
+        id: 'Ocean Rope Swing',
+        title: 'Ocean Rope Swing',
+        image: ropeImg,
+        pos: '50% 50%',
+        alt: 'A person swinging on a rope over the ocean',
+        description:
+          'Enjoy a playful seaside escape at the Ocean Rope Swing in Thalpe. Swing above the shore, take in sweeping Indian Ocean views, and capture memorable tropical photos. Visit this scenic coastal spot for a little adventure and a beautiful break by the sea.',
+        travel: 'Approx. 05 minutes from the villa'
+      },
+      {
+        id: 'Surfing in Ahangama',
+        title: 'Surfing in Ahangama',
+        image: surfImg,
         pos: '50% 50%',
         alt: 'A surfer riding a gentle wave',
         description:
-          'Learn to stand up on a board in gentle, beginner-friendly waves with patient local instructors. Lessons cover safety, paddling and balance, and boards and rash vests are provided. Most people are riding their first waves within an hour, and experienced surfers can book a guided session at the better breaks. Mornings usually offer the cleanest conditions.',
+          'Catch the waves in Ahangama, a popular surfing destination on Sri Lanka’s southern coast. With scenic beaches and surf breaks for different skill levels, it’s a great spot to learn or ride the waves. Visit Ahangama for an unforgettable day of surfing and tropical coastal views.',
         travel: 'Approx. 15 minutes from the villa'
       },
       {
-        id: 'quad-bike-trail',
-        title: 'Quad Bike Trail',
-        image: null,
+        id: 'Whale Watching in Mirissa',
+        title: 'Whale Watching in Mirissa',
+        image: whaleImg,
         pos: '50% 50%',
-        alt: 'Quad bikes on a trail through coconut groves',
+        alt: 'A whale breaching in the ocean',
         description:
-          'Ride a guided trail through coconut groves, village paths and open fields on a comfortable quad bike. Helmets and a short briefing are included, and guides set a pace to suit the group, so beginners are welcome. The route stops at a quiet viewpoint for photographs and a cold drink, making it a fun, dusty half-day adventure.',
-        travel: 'Approx. 30 minutes from the villa'
-      },
-      {
-        id: 'waterfall-trek',
-        title: 'Waterfall Trek',
-        image: null,
-        pos: '50% 50%',
-        alt: 'A waterfall pouring into a natural pool in the forest',
-        description:
-          'Hike through lush forest to a hidden waterfall and cool off in the natural pool at its base. The walk is moderate, with some uneven steps, so wear sturdy shoes and bring a swimsuit and a towel. A local guide leads the way and shares stories of the area. Go in the morning, when the paths are shaded and quiet.',
-        travel: 'Approx. 50 minutes from the villa'
+          'Experience an unforgettable whale-watching adventure in Mirissa, one of Sri Lanka’s best-known marine wildlife destinations. Enjoy a scenic ocean journey with opportunities to spot blue whales, dolphins, and other marine life. Visit Mirissa and discover the wonders of the Indian Ocean while creating lasting memories.',
+        travel: 'Approx. 45 minutes from the villa'
       }
     ]
   }
