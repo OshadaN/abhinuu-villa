@@ -1,4 +1,3 @@
-// All editable copy & media lives here. Swap placeholders for real content when the client sends it.
 import slide1 from '../assets/images/hero/01.webp'
 import slide2 from '../assets/images/hero/02.PNG'
 import slide3 from '../assets/images/hero/03.webp'
