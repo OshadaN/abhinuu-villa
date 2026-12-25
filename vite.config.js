@@ -16,6 +16,7 @@ const cspPlugin = () => ({
 
 export default defineConfig({
   plugins: [react(), cspPlugin()],
+  assetsInclude: ['**/*.PNG', '**/*.JPG', '**/*.JPEG'],
   server: { host: true, port: 5173 }, // host: true shows the Network (IP) URL so phones on the same Wi-Fi can open the site
   preview: { host: true, port: 4173 },
   appType: 'spa', // /gallery, /contact-us … fall back to index.html on refresh
