@@ -1,6 +1,6 @@
 // Section ids double as URL paths: /home, /packages, /gallery, /reviews, /about-us, /contact-us
 export const SECTIONS = [
-  { id: 'home', label: 'Hom' },
+  { id: 'home', label: 'Home' },
   { id: 'packages', label: 'Packages' },
   { id: 'gallery', label: 'Gallery' },
   { id: 'excursions', label: 'Excursions' },
