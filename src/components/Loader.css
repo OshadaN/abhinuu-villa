@@ -9,7 +9,7 @@
 .loader__line { flex: 1 1 0; max-width: 150px; height: 2px; background: #000; }
 .loader__line--l { transform-origin: 100% 50%; }
 .loader__line--r { transform-origin: 0% 50%; }
-.loader__tag p { margin: 0; display: flex; flex-wrap: wrap; justify-content: center; column-gap: 0.55em; font-family: var(--font-display); text-transform: uppercase; letter-spacing: 0.2em; font-size: clamp(0.62rem, 2.1vw, 1.05rem); color: #000; text-align: center; }
+.loader__tag p { margin: 0; display: flex; flex-wrap: nowrap; white-space: nowrap; justify-content: center; column-gap: 0.55em; font-family: var(--font-display); text-transform: uppercase; letter-spacing: 0.2em; font-size: clamp(0.56rem, 2.6vw, 1.05rem); color: #000; text-align: center; }
 .loader__wordmask { display: inline-block; overflow: hidden; padding: 0.15em 0; }
 .loader__word { display: inline-block; }
-@media (max-width: 480px) { .loader__tag p { letter-spacing: 0.12em; flex-direction: column; row-gap: 0.1em; } .loader__line { max-width: 60px; } }
+@media (max-width: 480px) { .loader__tag { gap: 0.6rem; } .loader__tag p { letter-spacing: 0.12em; column-gap: 0.45em; } .loader__line { max-width: 56px; } }
