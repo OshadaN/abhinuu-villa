@@ -45,7 +45,7 @@ export default function Lightbox({ items, index, setIndex, onClose }) {
       <button className="lb__close" onClick={onClose} aria-label="Close photo (Esc)" data-autofocus><Close /></button>
       <button className="lb__nav lb__nav--prev" onClick={prev} aria-label="Previous photo"><ChevronLeft /></button>
       <figure className="lb__stage" ref={stage}>
-        <div className="lb__photo"><Photo item={item} large /></div>
+        <div className={`lb__photo${item.src ? '' : ' is-ph'}`}><Photo item={item} large /></div>
         <figcaption>{index + 1} / {count}</figcaption>
       </figure>
       <button className="lb__nav lb__nav--next" onClick={next} aria-label="Next photo"><ChevronRight /></button>

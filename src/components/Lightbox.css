@@ -1,7 +1,8 @@
 .lb { position: fixed; inset: 0; z-index: 600; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: clamp(0.5rem, 2vw, 1.5rem); padding: clamp(56px, 8vh, 80px) clamp(10px, 3vw, 40px) clamp(16px, 4vh, 36px); background: rgba(24, 7, 3, 0.94); backdrop-filter: blur(8px); }
 .lb__stage { margin: 0; display: grid; justify-items: center; gap: 0.8rem; min-width: 0; }
-.lb__photo { position: relative; width: min(100%, 1100px); height: min(78vh, 78dvh); border-radius: 6px; overflow: hidden; background: var(--sand); }
-.lb__photo > img { width: 100%; height: 100%; object-fit: contain; background: #1a0a05; }
+.lb__photo { position: relative; display: grid; place-items: center; max-width: 100%; border-radius: 8px; overflow: hidden; box-shadow: 0 30px 80px -30px rgba(0, 0, 0, 0.8); }
+.lb__photo > img { display: block; width: auto; height: auto; max-width: min(100%, 1200px); max-height: min(80vh, 80dvh); object-fit: contain; }
+.lb__photo.is-ph { width: min(100%, 900px); height: min(70vh, 70dvh); background: var(--sand); }
 .lb__photo .ph { position: absolute; }
 .lb figcaption { color: rgba(245, 235, 224, 0.75); letter-spacing: 0.14em; font-size: 0.9rem; }
 .lb__close { position: absolute; top: clamp(10px, 2.4vh, 22px); right: clamp(10px, 2.4vw, 26px); width: 50px; height: 50px; display: grid; place-items: center; border-radius: 50%; background: var(--cream); color: var(--primary); font-size: 1.5rem; transition: transform 0.45s var(--ease), background 0.3s; z-index: 2; }
@@ -14,5 +15,6 @@
   .lb__nav { grid-row: 2; width: 44px; height: 44px; }
   .lb__nav--prev { justify-self: end; margin-right: 0.5rem; }
   .lb__nav--next { justify-self: start; margin-left: 0.5rem; }
-  .lb__photo { height: 64dvh; }
+  .lb__photo > img { max-height: 64dvh; }
+  .lb__photo.is-ph { height: 64dvh; }
 }

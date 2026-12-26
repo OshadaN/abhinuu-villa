@@ -11,8 +11,6 @@ const ExcursionModal = lazy(() => import('../components/ExcursionModal'))
 export default function Excursions() {
   const root = useRef(null)
   const cursor = useRef(null)
-  const xTo = useRef(null)
-  const yTo = useRef(null)
   const [open, setOpen] = useState(null)
   useReveal(root)
 
@@ -32,25 +30,45 @@ export default function Excursions() {
     return () => ctx.revert()
   }, [])
 
-  // The cursor turns into a circle that says "Explore" while it is over a box
+  // The cursor turns into a round "Explore" label while it is over a box.
   useEffect(() => {
-    xTo.current = gsap.quickTo(cursor.current, 'x', { duration: 0.4, ease: 'power3' })
-    yTo.current = gsap.quickTo(cursor.current, 'y', { duration: 0.4, ease: 'power3' })
+    const el = cursor.current
+    if (!el || !hasHover()) return undefined
+    let on = false
+    let x = -200
+    let y = -200
+    const show = (v) => {
+      if (v !== on) {
+        on = v
+        el.classList.toggle('is-on', v)
+      }
+    }
+    hideCursor.current = () => show(false)
+    const onMove = (e) => {
+      x = e.clientX
+      y = e.clientY
+      const overCard = !!e.target.closest?.('.ex__card')
+      if (!overCard && !on) return
+      el.style.transform = `translate3d(${x}px, ${y}px, 0)` // glued to the pointer, no easing
+      show(overCard)
+    }
+    // the page scrolls under a still mouse: check again what is under the pointer
+    const onScroll = () => show(!!document.elementFromPoint(x, y)?.closest('.ex__card'))
+    const off = () => show(false)
+    window.addEventListener('pointermove', onMove, { passive: true })
+    window.addEventListener('scroll', onScroll, { passive: true })
+    window.addEventListener('blur', off)
+    document.documentElement.addEventListener('mouseleave', off)
+    return () => {
+      window.removeEventListener('pointermove', onMove)
+      window.removeEventListener('scroll', onScroll)
+      window.removeEventListener('blur', off)
+      document.documentElement.removeEventListener('mouseleave', off)
+    }
   }, [])
-  const enter = (e) => {
-    if (!hasHover()) return
-    gsap.set(cursor.current, { x: e.clientX, y: e.clientY })
-    gsap.to(cursor.current, { autoAlpha: 1, scale: 1, duration: 0.45, ease: 'back.out(2)' })
-  }
-  const move = (e) => {
-    if (!hasHover()) return
-    xTo.current?.(e.clientX)
-    yTo.current?.(e.clientY)
-  }
-  const leave = () => gsap.to(cursor.current, { autoAlpha: 0, scale: 0.4, duration: 0.25 })
 
   const openItem = (e, item, cat) => {
-    leave()
+    hideCursor.current()
     let { clientX: x, clientY: y } = e
     if (!e.detail) {
       // opened with the keyboard: grow from the middle of the box
@@ -84,9 +102,6 @@ export default function Excursions() {
                     <button
                       className="ex__card"
                       onClick={(e) => openItem(e, item, cat)}
-                      onPointerEnter={enter}
-                      onPointerMove={move}
-                      onPointerLeave={leave}
                       aria-haspopup="dialog"
                       aria-label={`${item.title} – explore`}
                     >
@@ -105,7 +120,7 @@ export default function Excursions() {
         </div>
       </div>
 
-      <span className="ex__cursor" ref={cursor} aria-hidden="true">Explore</span>
+      <span className="ex__cursor" ref={cursor} aria-hidden="true"><span className="ex__cursor-in">Explore</span></span>
 
       {open && (
         <Suspense fallback={null}>
