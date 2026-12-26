@@ -92,11 +92,24 @@ export const whatsappUrl = (text = '') => {
   return `https://wa.me/${number}${text ? `?text=${encodeURIComponent(text)}` : ''}`
 }
 
-export const gmailComposeUrl = (
-  subject = 'Enquiry about Abhinuu Villa',
-  body = 'Hello Abhinuu team,\n\nI would like to know more about staying at the villa.\n\nName:\nContact number:\nPreferred date:\n\nThank you.'
-) =>
+const EMAIL_SUBJECT = 'Enquiry about Abhinuu Villa'
+const EMAIL_BODY = 'Hello Abhinuu team,\n\nI would like to know more about staying at the villa.\n\nName:\nContact number:\nPreferred date:\n\nThank you.'
+
+// Desktop: opens Gmail in the browser with subject and body filled in
+export const gmailComposeUrl = (subject = EMAIL_SUBJECT, body = EMAIL_BODY) =>
   `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(SITE.email)}&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`
+
+// Phones / tablets: a standard "mailto:" link. Mail apps fill in the subject and body from it.
+export const mailtoUrl = (subject = EMAIL_SUBJECT, body = EMAIL_BODY) =>
+  `mailto:${SITE.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body.replace(/\n/g, '\r\n'))}`
+
+// Desktop -> Gmail web in a new tab; touch devices -> let the "mailto:" link open the phone's mail app
+export const openEmail = (e) => {
+  const touch = window.matchMedia('(pointer: coarse)').matches
+  if (touch) return
+  e.preventDefault()
+  window.open(gmailComposeUrl(), '_blank', 'noopener,noreferrer')
+}
 
 const GOOGLE_MAPS_LINK = /^https:\/\/((www\.|maps\.)?google\.[a-z.]+\/maps|maps\.app\.goo\.gl|goo\.gl\/maps)/i
 

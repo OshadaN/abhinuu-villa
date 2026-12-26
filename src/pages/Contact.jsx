@@ -1,7 +1,7 @@
 import { useRef } from 'react'
 import { useReveal } from '../lib/hooks'
 import { SITE } from '../lib/config'
-import { gmailComposeUrl, whatsappUrl } from '../lib/whatsapp'
+import { mailtoUrl, openEmail, whatsappUrl } from '../lib/whatsapp'
 import EnquiryForm from '../components/EnquiryForm'
 import { Mail, Pin, WhatsApp } from '../components/Icons'
 import './Contact.css'
@@ -21,7 +21,7 @@ export default function Contact() {
               <Mail />
               <div>
                 <span>Email</span>
-                <a href={gmailComposeUrl()} target="_blank" rel="noopener noreferrer">{SITE.email}</a>
+                <a href={mailtoUrl()} onClick={openEmail}>{SITE.email}</a>
               </div>
             </li>
             <li>
