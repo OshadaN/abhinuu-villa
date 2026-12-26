@@ -145,13 +145,6 @@ export const REVIEWS = [
     text:
       'The place is beautiful and quaint! Just next to the beach, a perfect getaway location. The host is quite hospitable and catered to all our requests. Highly recommend.'
   },
-  {
-    name: 'Ishani Jamwal',
-    stars: 5,
-    text:
-      'The place is beautiful and quaint! Just next to the beach, a perfect getaway location. The host is quite hospitable and catered to all our requests. Highly recommend.'
-  }
-
 ]
 
 // ---------- About ----------
