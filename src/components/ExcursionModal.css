@@ -12,5 +12,5 @@
 .xm__close:hover { transform: rotate(90deg); background: #fff; }
 @media (max-width: 760px) {
   .xm__panel { grid-template-columns: 1fr; }
-  .xm__media { aspect-ratio: 4 / 3; min-height: 0; }
+  .xm__media { aspect-ratio: auto; height: clamp(200px, 62vw, 340px); min-height: 0; }
 }
