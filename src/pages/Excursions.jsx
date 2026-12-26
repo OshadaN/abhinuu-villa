@@ -31,6 +31,7 @@ export default function Excursions() {
   }, [])
 
   // The cursor turns into a round "Explore" label while it is over a box.
+  const hideCursor = useRef(() => {})
   useEffect(() => {
     const el = cursor.current
     if (!el || !hasHover()) return undefined
